@@ -1,0 +1,3 @@
+-Installed Postgrey SQL, and created a new git repo for de learning and revision
+-Problems PSQL was not recognized in the terminal 
+-Fixed it using Postgrey bin folder and reopened the terminal
